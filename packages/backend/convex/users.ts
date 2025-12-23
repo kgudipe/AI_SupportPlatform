@@ -17,5 +17,7 @@ export const add = mutation({
                 name: "Koushik"
             }
         )
+        return userId
     }
+    
 })
